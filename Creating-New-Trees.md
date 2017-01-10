@@ -1,5 +1,3 @@
-## Creating New Trees
-
 Just like smaller plants, trees need to contain seed prefabs as well. 
 
 To indicate that a plant will become a tree, you will need set 
