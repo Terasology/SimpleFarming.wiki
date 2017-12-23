@@ -47,6 +47,7 @@ See the guide pages on adding a Vine or Bush for information on how to use these
 | int | *maxTime* | The **maximum** time this stage will last in milliseconds | N/A |
 
 **Example**
+
     {
       "minTime": 5000,
       "maxTime": 8000
