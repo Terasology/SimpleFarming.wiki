@@ -2,6 +2,7 @@ In order to create functioning bush you will need both a seed and a bush. The fo
 
 ## The seed
 The seed is any item containing a [`SeedDefinitionComponent`](https://github.com/Terasology/SimpleFarming/wiki/Components#seed-definition). This component marks the item as a seed and allows it to plant a bush when it is used. The seed component contains a single field, `prefab` which is the name of the prefab containing the bush information, namely a [`BushDefinitionComponent`](https://github.com/Terasology/SimpleFarming/wiki/Components#bush-definition). If a prefab is not specified then the prefab used is the one containing the seed info. This allows for all the bush and seed information to exist on the one prefab file.  
+If this is instead a seed for a [Vine](https://github.com/Terasology/SimpleFarming/wiki/Creating-a-new-Vine) then the `prefab` should point to a prefab containing a [`VineDefinitionComponent`](https://github.com/Terasology/SimpleFarming/wiki/Components#vine-definition). The prefab linked should only contain one of the two DefinitionComponent options, as using both can lead to confusion over which takes priority.  
 For example, this is the seed prefab for *AdditionalFruits:Pineapple*  
 ![Image](https://i.imgur.com/KDP7P2h.png)
 
