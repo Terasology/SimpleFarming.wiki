@@ -1,64 +1,47 @@
-Note: This test plan is created in order, please follow the test order so that it's easier for you to test the module. You can use the `give <item name>` command to get the items needed.
+*Note: This test plan has a specific order, please follow the test sections in order so that it's easier for you to test the module. You can use the `give <item name>` command to get the items needed.*
 
-Setup Test (1 Tests)
-----------
+
+## Setup
 Before we begin testing the functionality of the module, we need to make sure that the module is running without any conflicts and errors by following this steps:
 
-1. Download/Update the SimpleFarming module.
-`gradlew fetchModuleSimpleFarming`
+1. Startup the game through the launcher
+2. Create a new world with **only** EdibleFlora** and it's dependencies enabled.
+3. Verify that the world loads correctly and that the console log doesn't print out any errors.
 
-2. Create a new world with only SimpleFarming module and it's dependencies activated.
-3. Verify that the world has been successfully created and loaded. Check for errors in the console.
+In order to obtain the items in a control manner please use the give commands via the console, which can be displayed using `\`` or `f1` 
 
-Seed Test (1 Test)
-----------
-Seed is the most essential part of SimpleFarming, without it the whole module can't be tested. So we need to test it first!
+## Seeds
 
- 1. Right-click on the ground while holding a TestberrySeed.
- 2. Verify whether or not the seed is planted.
+ 1. Use `give Apple`
+ 2. Right click on the ground whilst holding the Apple
+ 3. Verify that the Apple is removed
+ 4. Verify that an Apple Bush has been planted where you right clicked.
 
-Growth Test (3 Tests)
-----------
-After you planted the seed, the plant will start growing. Now we need to verify whether or not the plant is growing like it's suppose to be.
+## Growth
 
 **Basic Growth Test**
- 1. Plant a TestberrySeed.
- 2. Verify whether or not the plant grows.
+1. Plant another Apple like in the [Seeds section]().
+2. Verify that it steps through multiple stages
+3. Verify that the stages are all different.
 
- **Random Interval Growth Test**
- 1. Plant 5 TestberrySeed ***(Be as fast as you can)***
- 2. Verify whether or not the plant grows in a random interval, somewhere between 5-10 seconds ***(Not all of them grow in the same time).***
+**Duration growth test**
 
-*Note: If this test fails, try doing it again. This test can be a bit inconsistent due to the limited sample size.*
+1. Plant three Apples as quickly as possible.
+2. Verify that they all progress through the stages but at different times
 
- **Fixed Growth Test**
- 1. Plant 5 TestberrySeed ***(Be as fast as you can)***
- 2. Verify whether or not the plant grows within 10 seconds at maximum.
+## Harvesting
 
-Harvest Test (1 Test)
-----------
-1. Plant a TestberrySeed
-2. Wait until it's fully-grown. ***(This is indicated by berries appearing in the bushes)***
-3. Press `e` while facing the bush.
-4. Verify whether or not a Testberry is dropped near the bush.
+1. Plant a new Apple and press `E` on it before it reaches the last stage.
+2. Verify nothing happens.
+3. Press `E` on it once it is fully grown
+4. Verify that the bush regresses one stage
+5. Verify that you now have been given at least one Apple
 
-Destroy Test (1 Test)
-----------
- 1. Plant a TestberrySeed
- 2. Destroy the TestberryBush by holding left-click while facing the bush until it's destroyed.
- 3. Verify whether or not a TestberrySeed is dropped.
+## Destruction
 
+1. Plant a new Apple
+2. Destroy it before it is fully grown.
+3. Verify that it drops nothing
+4. Destroy a fully grown bush from a previous test.
+5. Verify that it drops Apples.
  
-Item Test (2 Tests)
-----------
-**Growth Can**
- 1. Plant a TestberrySeed
- 2. Right-click on the plant while holding the Growth Can.
- 3. Verify whether or not the plant immediately grows into the next growth stage.
-
-**Ungrowth Can**
-
-*Use the plant from the previous test*
-
-1. Right-click on the plant while holding the Ungrowth Can
-2. Verify whether or not the plant immediately goes back 1 growth stage.
