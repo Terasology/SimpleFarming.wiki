@@ -1,14 +1,15 @@
 *Note: This test plan has a specific order, please follow the test sections in order so that it's easier for you to test the module. You can use the `give <item name>` command to get the items needed.*
 
+**As this module contains no content, *EdibleFlora* is used to provide the test item**
 
 ## Setup
 Before we begin testing the functionality of the module, we need to make sure that the module is running without any conflicts and errors by following this steps:
 
 1. Startup the game through the launcher
-2. Create a new world with **only** EdibleFlora** and it's dependencies enabled.
+2. Create a new world with **only** EdibleFlora and it's dependencies enabled.
 3. Verify that the world loads correctly and that the console log doesn't print out any errors.
 
-In order to obtain the items in a control manner please use the give commands via the console, which can be displayed using `\`` or `f1` 
+In order to obtain the items in a control manner please use the give commands via the console, which can be displayed using `` ` ``or `f1` 
 
 ## Seeds
 
